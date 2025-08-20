@@ -100,8 +100,6 @@ def sample_responses(input_text,msgSenderData):
     if user_message in ("who are you", "who are you?"):
         return "I am Aadesh Lokhande's bot"
     
-    if user_message in ("chutiya","chutiye","lawde","lawdu","lawda","gandu","bsdk","bhosdike","madarchod","mc","bc",):
-        return f"sun be {fname} {lname}\nYahi patak ke Chod Denge...\nNikal madarchod..."
 
     if user_message in ("time?", "time"):
         now = datetime.now()
