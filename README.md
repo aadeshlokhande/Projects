@@ -1,29 +1,45 @@
-# Projects
+# 🚀 Projects — Django · Flask · Node.js · Python
 
-A collection of projects and mini-apps built while learning web development and Python. Each folder is a separate project.
+![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000?style=flat&logo=flask&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 
-## Highlights
+A collection of **15+ projects and mini-apps** — each folder is a separate, runnable project.
+
+## 🌐 Web apps
+
+| Project | Tech | What it is |
+|---|---|---|
+| ⭐ [E-Commerce Django](E-Commerce%20Django/) | Django | **GadgetMarket** — e-commerce web app |
+| [Student Management System](Student%20management%20System%20Flask/) | Flask | Student records management |
+| [Hotel Management](HotelManagementProject/) | Python | Hotel management project |
+| [Zomato Restaurants](Nodejs/001%20Zomato-Restaurants/) | Node.js | Restaurants API project |
+| [Zomato Menus](Nodejs/002%20Zomato-Menus/) | Node.js | Menus API project |
+| [Student Management (Node)](Nodejs/studentManagementSystem/) | Node.js | Student system, Node version |
+| [Invoice](invoice/) | Python | Invoicing mini-app |
+
+## 🧩 Chrome extensions
+[DarkView · ScreenshotTool · WebEdit](ChromeExtension/) — extension experiments (see also the main [Chrome-Extensions](https://github.com/aadeshlokhande/Chrome-Extensions) repo).
+
+## 🤖 Bots & mini apps
 | Project | What it is |
 |---|---|
-| `E-Commerce Django/` | E-commerce web app built with Django |
-| `Student management System Flask/` | Student management system built with Flask |
-| `HotelManagementProject/` | Hotel management project |
-| `ChromeExtension/` | Chrome extension experiments |
-| `telagramBot/` | Telegram bot |
-| `To-do list CLI/` | Command-line to-do list |
-| `tictactoe/` | Tic-tac-toe game |
-| `PeriodicTable/` | Periodic table project |
-| `invoice/` | Invoice project |
-| `MagicBox/`, `VideoEnglish/`, `Nodejs/`, `RupeshProjects/` | More experiments and practice projects |
-| `colours in python.py`, `life calculator.py` | Small standalone Python scripts |
+| [Telegram Bot](telagramBot/) | Telegram bot in Python |
+| [Tic-Tac-Toe](tictactoe/) | Classic game |
+| [To-Do List CLI](To-do%20list%20CLI/) | Command-line to-do app |
+| [Periodic Table](PeriodicTable/) | Interactive periodic table |
+| [MagicBox](MagicBox/) · [VideoEnglish](VideoEnglish/) | Experiments |
+| `colours in python.py` · `life calculator.py` | Standalone Python scripts |
 
-## How to run
-Open a project folder and check for its own instructions/requirements. Typical Python projects run with:
-
+## ▶️ Run a project
+Open its folder and follow its instructions. Typical flow:
 ```bash
 pip install -r requirements.txt   # if present
-python app.py                     # or manage.py runserver for Django
+python app.py                     # Flask / Python apps
+python manage.py runserver        # Django apps
+npm install && npm start          # Node.js apps
 ```
 
-## Tech used across projects
-Python • Django • Flask • JavaScript • HTML/CSS • Node.js
+---
+👤 **Adesh Lokhande** · [GitHub](https://github.com/aadeshlokhande) · [Portfolio](https://aadeshlokhande.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/aadesh-lokhande/)
